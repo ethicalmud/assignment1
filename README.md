@@ -1,2 +1,1 @@
-# assignment1
-Lab 1 Assignment WebDev1
+This is LAB1 assignment for the subject Web Development 1. It is a one-page portfolio
